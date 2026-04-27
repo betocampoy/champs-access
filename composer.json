@@ -1,0 +1,23 @@
+{
+  "name": "betocampoy/champs-access",
+  "description": "Lightweight access control core for PHP projects. Permission checking by user, resource and provider adapters.",
+  "type": "library",
+  "license": "proprietary",
+  "keywords": [
+    "access",
+    "permission",
+    "acl",
+    "authorization",
+    "php"
+  ],
+  "autoload": {
+    "psr-4": {
+      "BetoCampoy\\Champs\\Access\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.1"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
